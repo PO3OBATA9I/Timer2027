@@ -1,0 +1,11 @@
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\bin\Debug\Timer.exe.config
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\bin\Debug\Timer.exe
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\bin\Debug\Timer.pdb
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.csproj.AssemblyReference.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.Form1.resources
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.Properties.Resources.resources
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.csproj.GenerateResource.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.csproj.CoreCompileInputs.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.exe
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\Timer\obj\Debug\Timer.pdb
